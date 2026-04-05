@@ -1,0 +1,57 @@
+// //http://localhost:2000/select
+// //http://localhost:2000/delete/:id
+// //http://localhost:2000/insert
+// //http://localhost:2000/update/:id
+
+
+// 🎨 1. Colors
+// bg-blue-500      /* background color */
+// text-white       /* text color */
+// border-red-400   /* border color */
+// 📏 2. Spacing (Margin & Padding)
+// m-4     /* margin */
+// mt-2    /* margin-top */
+// p-4     /* padding */
+// px-6    /* padding left & right */
+// py-2    /* padding top & bottom */
+// 📐 3. Width & Height
+// w-full     /* width 100% */
+// w-1/2      /* width 50% */
+// h-screen   /* full screen height */
+// h-64       /* fixed height */
+// 🔠 4. Typography
+// text-lg        /* font size */
+// font-bold      /* bold text */
+// text-center    /* center text */
+// uppercase      /* uppercase text */
+// 📦 5. Flexbox
+// flex             /* enable flex */
+// flex-col         /* column */
+// justify-center   /* center horizontally */
+// items-center     /* center vertically */
+// gap-4            /* space between items */
+// 🧱 6. Grid
+// grid
+// grid-cols-3      /* 3 columns */
+// gap-4
+// 🟦 7. Borders & Radius
+// border
+// border-2
+// rounded
+// rounded-lg
+// rounded-full
+// 🌑 8. Shadows
+// shadow
+// shadow-md
+// shadow-lg
+// 🖱️ 9. Hover & Effects
+// hover:bg-blue-600
+// hover:text-white
+// transition
+// duration-300
+// 📍 10. Position
+// relative
+// absolute
+// top-0
+// left-0
+// z-10
